@@ -1,0 +1,31 @@
+/* A tiny multi-theme design system to demo matoken. */
+:root {
+  --c-blue: #00F0FF;
+  --c-green: #00FF81;
+  --c-ink: #0d0f0d;
+  --radius-card: 14px;
+  --font-sans: -apple-system, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", monospace;
+  --weight-bold: 700;
+  --space-2: 8px;
+}
+
+:root, [data-theme="light"] {
+  --bg: #f6f6f3;
+  --surface: #ffffff;
+  --border: #e3e3dd;
+  --text-primary: var(--c-ink);
+  --accent: #0fae6e;
+  --shadow-sm: 0 1px 3px rgba(13,15,13,0.05), 0 1px 2px rgba(13,15,13,0.04);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #06080b;
+  --surface: #0c1015;
+  --border: #1b222b;
+  --text-primary: #f3f5f7;
+  --accent: var(--c-blue);
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.5);
+  color-scheme: dark;
+}

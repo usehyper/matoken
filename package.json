@@ -1,0 +1,35 @@
+{
+  "name": "matoken",
+  "version": "0.1.0",
+  "description": "Convert CSS custom properties (incl. multi-theme) into Figma design tokens (Tokens Studio format).",
+  "type": "module",
+  "bin": {
+    "matoken": "bin/matoken.mjs"
+  },
+  "main": "src/convert.mjs",
+  "exports": {
+    ".": "./src/convert.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "demo": "node bin/matoken.mjs examples/sample.css -o examples/sample.tokens.json"
+  },
+  "keywords": [
+    "figma",
+    "design-tokens",
+    "tokens-studio",
+    "css",
+    "css-variables",
+    "design-system",
+    "theme"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  }
+}
